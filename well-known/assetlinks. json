@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.junaidafridics_maker.twa",
-        "sha256_cert_fingerprints": ["53:F7:C5:45:FE:90:C2:8A:10:D8:F4:85:74:6F:EC:9B:69:A2:27:B1:EB:EE:8C:51:3E:52:D2:4A:1A:5D:0E:1A"]
-      }
-    }]
